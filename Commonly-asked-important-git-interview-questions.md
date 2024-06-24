@@ -21,3 +21,33 @@ Git is a [free and open source](https://git-scm.com/about/free-and-open-source) 
 * How do you rename a git branch ?
 * How do you list all branches that contain a specific commit ?
 * What is fast forward merge in git ?
+* How can you create an empty commit ?
+* How do you ignore changes in a tracked file ?
+* Significance of git merge --no--ff
+* How do you revert a git repository to a previous commit ?
+* What is a detached HEAD in git ? How do you fix a detached HEAD ?
+* What is - git rebase --interactive , git bisect, git push --force, git reflog, git commit --dry-run, git log --graph, git tag, git show, git archive, git checkout --track <remote/branch>, git reset --soft, git push --force-with-lease, git stash drop
+* How do you squash the last N commits in a single commit?
+* What is submodules in git ? How do you update a submodules ?
+* How do you change the url of a remote repo ?
+* How do you clean untracked files from your working directory?
+* How do you resolve a rebase conflict?
+* What is bare repo in git ?
+* Purpose of git tag -a ?
+* What is git blame and how do you use it ?
+* Difference between 'HEAD', 'working tree', 'index' in git ?
+* How do you make an existing git branch track remote branch ?
+* How do you configure git to ignore changes in file permissions?
+* How do you combine multiple commits into one without merging ?
+* How do you find who introduced a line of code using git ?
+* What is the purpose of git gc ?
+* What is git object model ?
+* What is git store data ?
+* What is the advantage of using a rebase over a merge?
+* What is git hook and how might you use it ?
+* What is the purpose of git-cherry-pick ?
+* How do you resolve a binary file conflict in git ?
+* Difference between git blame-L, git-fsck ?
+* How do you configure git to use a proxy?
+* Difference between a shallow clone and a deep clone ?
+* What is git revert --no-commit ?
